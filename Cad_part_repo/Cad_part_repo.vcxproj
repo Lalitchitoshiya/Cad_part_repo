@@ -138,6 +138,9 @@
     <ClCompile Include="C:\Users\Lalit Chitoshiya\Downloads\Pipe.cpp" />
     <ClCompile Include="C:\Users\Lalit Chitoshiya\Downloads\valve.cpp" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="..\README.md" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
